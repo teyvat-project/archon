@@ -16,8 +16,8 @@
     "test:e2e:ruby": "pnpm -F @natsuneko-laboratory/archon-e2e-ruby test"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
