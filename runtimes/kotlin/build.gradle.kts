@@ -3,8 +3,8 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 // Development project for the hand-written runtime. The generator copies src/main/kotlin into the generated SDK
 // (the package is rewritten); this build file is not copied.
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     `java-library`
 }
 
@@ -13,18 +13,18 @@ repositories {
 }
 
 dependencies {
-    api("io.ktor:ktor-client-core:3.6.0")
-    api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    api("io.ktor:ktor-client-core:3.6.2")
+    api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
-    testImplementation(platform("org.junit:junit-bom:5.14.4"))
+    testImplementation(platform("org.junit:junit-bom:5.14.5"))
     testImplementation(kotlin("test-junit5"))
     testImplementation("org.junit.jupiter:junit-jupiter-params")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
-    testImplementation("io.ktor:ktor-client-mock:3.6.0")
-    testImplementation("io.ktor:ktor-client-cio:3.6.0")
-    testImplementation("io.ktor:ktor-client-okhttp:3.6.0")
-    testImplementation("io.ktor:ktor-client-android:3.6.0")
+    testImplementation("io.ktor:ktor-client-mock:3.6.2")
+    testImplementation("io.ktor:ktor-client-cio:3.6.2")
+    testImplementation("io.ktor:ktor-client-okhttp:3.6.2")
+    testImplementation("io.ktor:ktor-client-android:3.6.2")
 }
 
 java {

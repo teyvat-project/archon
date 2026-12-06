@@ -1,12 +1,12 @@
 // End-to-end tests of the generated Kotlin SDK against e2e/mock-server; run with `pnpm test:e2e:kotlin`.
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
 }
 
 dependencies {
     testImplementation("archon.e2e:edge-cases")
-    testImplementation("io.ktor:ktor-client-cio:3.6.0")
-    testImplementation(platform("org.junit:junit-bom:5.14.4"))
+    testImplementation("io.ktor:ktor-client-cio:3.6.2")
+    testImplementation(platform("org.junit:junit-bom:5.14.5"))
     testImplementation(kotlin("test-junit5"))
     testImplementation("org.junit.jupiter:junit-jupiter-params")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
