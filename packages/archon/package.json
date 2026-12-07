@@ -54,8 +54,8 @@
     "node": ">=22.19.0"
   },
   "dependencies": {
-    "@apidevtools/json-schema-ref-parser": "^16.0.5",
-    "cac": "^7.1.0",
+    "@apidevtools/json-schema-ref-parser": "^16.1.1",
+    "cac": "^7.1.1",
     "jiti": "^2.7.0",
     "yaml": "^2.9.1"
   },
